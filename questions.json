@@ -1,0 +1,183 @@
+{
+  "heading": "G9NL_Conjunctions(MCQs)",
+  "topics": [
+    {
+      "heading": "Conjunctions",
+      "questions": [
+
+  
+  {
+    "questionNo": 1,
+    "question": ["Choose the option that correctly completes the sentence <b>using a coordinating conjunction that shows result.</b><br><b><i>He forgot to set his alarm, ______ he missed the early train.</i></b>"],
+    "options": [
+      { "text": "and" },
+      { "text": "but" },
+      { "text": "so" },
+      { "text": "yet" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Identify the <b>subordinating conjunction in the following sentence:</b><br><b><i>After the lights went out, the audience remained silent.</i></b>"],
+    "options": [
+      { "text": "After" },
+      { "text": "Lights" },
+      { "text": "Went" },
+      { "text": "Silent" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Complete the sentence using the correct correlative conjunction pair.<br><b><i>______ the instructions ______ the explanation was clear to the participants; both were confusing.</i></b>"],
+    "options": [
+      { "text": "Either / or" },
+      { "text": "Neither / nor" },
+      { "text": "Both / and" },
+      { "text": "Not only / and" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which of the following sentences uses a subordinating conjunction?"],
+    "options": [
+      { "text": "He was late, so he missed the beginning of the lecture." },
+      { "text": "You can take the stairs or the elevator." },
+      { "text": "She stayed quiet because she was unsure of the answer." },
+      { "text": "Both the manager and the assistant attended the meeting." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which sentence <b>uses an incorrect pair of correlative conjunctions?</b>"],
+    "options": [
+      { "text": "Neither the players nor the coach was satisfied." },
+      { "text": "Either you apologise or accept the consequences." },
+      { "text": "Not only did she finish early, she checked her work." },
+      { "text": "Both the plan and the execution were effective." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which of the following <b>contains a misuse of a conjunction?</b>"],
+    "options": [
+      { "text": "He wanted to leave early, but he stayed until the end." },
+      { "text": "She is not only creative but also hardworking." },
+      { "text": "You can either join now or wait for the next session." },
+      { "text": "He studied hard, so that he failed the test." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["Choose the conjunction that <b>BEST completes the sentence.</b><br><b><i>She kept running, ______ she was completely exhausted.</i></b>"],
+    "options": [
+      { "text": "because" },
+      { "text": "although" },
+      { "text": "unless" },
+      { "text": "if" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which of the following <b>contains a compound sentence joined by a coordinating conjunction?</b>"],
+    "options": [
+      { "text": "While he was reading, the phone rang." },
+      { "text": "If you need help, ask the teacher." },
+      { "text": "She wanted to improve, so she practised daily." },
+      { "text": "Although he tried hard, he failed." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Complete the sentence correctly using correlative conjunctions to show inclusion and agreement. <br><b><i>______ the teacher ______ the students agreed to extend the deadline.</i></b>"],
+    "options": [
+      { "text": "Either / or" },
+      { "text": "Both / and" },
+      { "text": "Neither / nor" },
+      { "text": "Not only / but also" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["What is the function of the conjunction in the following sentence?<br><b><i>He stayed inside, <u>since</u> the weather was getting worse.</i></b>"],
+    "options": [
+      { "text": "Showing time" },
+      { "text": "Showing contrast" },
+      { "text": "Showing reason" },
+      { "text": "Showing result" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence using the correct option:<br><b><i>Despite having access to great wealth, the monk chose to live a simple and disciplined life, almost like an __________.</i></b>"],
+    "options": [
+      { "text": "fanatic" },
+      { "text": "ascetic" },
+      { "text": "parapet" },
+      { "text": "stand by" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word fanatic?"],
+    "options": [
+      { "text": "A person who lives a life of simplicity and self-denial" },
+      { "text": "A protective wall along the edge of a roof or bridge" },
+      { "text": "A person with extreme and often unreasonable enthusiasm" },
+      { "text": "To withdraw from a position or responsibility" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Complete the following sentence using the correct option:<br><b><i>The coach decided to __________ and allow the assistant to take charge of the team for the rest of the season.</i></b>"],
+    "options": [
+      { "text": "stand by" },
+      { "text": "fanatic" },
+      { "text": "stand down" },
+      { "text": "parapet" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["What does the idiom stand by mean?"],
+    "options": [
+      { "text": "To resign from a position" },
+      { "text": "To support someone or remain ready for action" },
+      { "text": "To build a protective structure" },
+      { "text": "To live without comforts" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the following sentence using the correct option:<br><b><i>The soldiers took cover behind the stone __________ as they defended the fortress from attack.</i></b>"],
+    "options": [
+      { "text": "ascetic" },
+      { "text": "stand down" },
+      { "text": "parapet" },
+      { "text": "fanatic" }
+    ],
+    "answer": 2
+  }
+
+
+]
+
+
+
+
+    }
+  ]
+}
